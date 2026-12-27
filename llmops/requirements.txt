@@ -1,0 +1,9 @@
+fastapi
+
+pymysql
+aiomysql
+alembic
+fastmcp
+pydantic
+python-dotenv
+uvicorn[standard]
